@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/andrejlubura-rgb/web-lab13-currency/actions/workflows/ci.yml/badge.svg)
 
-**Live:** https://YOUR-APP.onrender.com
+**Live:** https://web-lab13-currency-9p7t.onrender.com
 
 Converts an amount between EUR, USD, GBP, CHF and JPY with rates from the Frankfurter API,
 fetched by our own endpoint `api/convert.php`.
