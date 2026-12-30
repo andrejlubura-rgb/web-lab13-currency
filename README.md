@@ -23,4 +23,4 @@ vendor/bin/phpunit                   # the unit tests
 
 ## Red run (not deployed)
 
-PASTE-LINK-HERE
+https://github.com/andrejlubura-rgb/web-lab13-currency/actions/runs/52763956212

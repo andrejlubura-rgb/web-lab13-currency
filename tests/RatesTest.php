@@ -11,7 +11,7 @@ class RatesTest extends TestCase
         $raw = ['date' => '2026-12-30', 'rates' => ['USD' => 1.5]];
 
         $this->assertSame(
-            ['date' => '2026-12-30', 'rate' => 1.5, 'result' => 999.0],
+            ['date' => '2026-12-30', 'rate' => 1.5, 'result' => 150.0],
             Rates::convert($raw, 'USD', 100)
         );
     }
